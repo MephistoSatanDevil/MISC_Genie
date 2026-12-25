@@ -16,6 +16,7 @@ ALWAYS
 		reload_array = dr_reload
 	END
 	ACTION_IF GAME_IS ~EET~ BEGIN
+		OUTER_SET bg2_chapter = 12
 		OUTER_FOR (i=1; i<=10; i=i+1) BEGIN
 		OUTER_SET bg2_chapter = bg2_chapter + 1
 		OUTER_SPRINT name_source ~bg2_chapter_%i%~
@@ -34,6 +35,7 @@ LANGUAGE ~Polish~  ~polish~  ~RGenie/tra/polish/setup RGenie.tra~
 LANGUAGE ~Italian~  ~italian~  ~RGenie/tra/italian/setup RGenie.tra~
 LANGUAGE ~German~  ~german~  ~RGenie/tra/german/setup RGenie.tra~
 LANGUAGE ~French~  ~french~  ~RGenie/tra/french/setup RGenie.tra~
+LANGUAGE ~Schinese~ ~schinese~ ~RGenie/tra/schinese/setup RGenie.tra~
 
 
 BEGIN @0
